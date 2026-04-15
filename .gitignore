@@ -1,0 +1,17 @@
+# Dependency directories
+node_modules/
+
+# Build artifacts
+build/
+dist/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Editor-specific
+.vscode/
+.idea/
+.DS_Store
